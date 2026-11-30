@@ -690,6 +690,163 @@
       "feedback_pr": true,
       "copy_about": true,
       "copy_topics": true
+    },
+    {
+      "slug": "prasenzubung-01",
+      "name": "Präsenzübung 01",
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "copy_about": true,
+      "copy_topics": true,
+      "template": {
+        "owner": "PHL-INF520-Programmierprojekt",
+        "repo": "praesenzuebung-01-ws2627",
+        "branch": "main"
+      },
+      "description": "Präsenzübung 01 im WiSe 26/27",
+      "due": "2026-12-01T10:30:00Z",
+      "due_meta": {
+        "input": "2026-12-01T11:30:00",
+        "zone": "Europe/Berlin",
+        "offset": "+01:00",
+        "source": "auto-detected"
+      },
+      "available_from": "2026-12-01T09:00:00Z",
+      "available_from_meta": {
+        "input": "2026-12-01T10:00:00",
+        "zone": "Europe/Berlin",
+        "offset": "+01:00",
+        "source": "auto-detected"
+      },
+      "tests": [
+        {
+          "name": "ExamScoreCalculator - Task 1 - ExamScoreCalculator exists",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_1_exam_score_calculator_exists'",
+          "points": 3,
+          "timeout": 120
+        },
+        {
+          "name": "ExamScoreCalculator - Task 2 - main method exists",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_2_main_method_exists'",
+          "points": 3,
+          "timeout": 120
+        },
+        {
+          "name": "ExamScoreCalculator - Task 3 - totalPoints variable exists",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_3_local_variable_named_totalPoints_exists'",
+          "points": 3,
+          "timeout": 120
+        },
+        {
+          "name": "ExamScoreCalculator - Task 4 - numberOfStudents exists",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_4_local_variable_named_numberOfStudents_exists'",
+          "points": 3,
+          "timeout": 120
+        },
+        {
+          "name": "ExamScoreCalculator - Task 5 - averagePointsPerStudent var",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_5_local_variable_named_averagePointsPerStudent_exists'",
+          "points": 4,
+          "timeout": 120
+        },
+        {
+          "name": "ExamScoreCalculator - Task 6 - prints correct value",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.exam.ExamScoreCalculatorTest.task_6_correct_value_is_printed_to_console'",
+          "points": 4,
+          "timeout": 120
+        },
+        {
+          "name": "Cafeteria - Task 1 - cafeteria instantiated",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_1_cafeteria_instantiated'",
+          "points": 2,
+          "timeout": 120
+        },
+        {
+          "name": "Cafeteria - Task 2 - students instantiated",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_2_students_instantiated'",
+          "points": 6,
+          "timeout": 60
+        },
+        {
+          "name": "Cafeteria - Task 3 - meals instantiated",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_3_meals_instantiated'",
+          "points": 4,
+          "timeout": 60
+        },
+        {
+          "name": "Cafeteria - Task 4 - meals added to cafeteria",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_4_meals_added_to_cafeteria'",
+          "points": 4,
+          "timeout": 60
+        },
+        {
+          "name": "Cafeteria - Task 5 - students buy correct meals",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_5_students_buy_correct_meals'",
+          "points": 6,
+          "timeout": 60
+        },
+        {
+          "name": "Cafeteria - Task 6 - balances after purchase printed",
+          "type": "run",
+          "run": "./gradlew test --tests 'de.phl.programmingproject.cafeteria.CafeteriaTest.task_6_balances_after_purchase_printed'",
+          "points": 8,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 1 - attack method implemented",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_1_attack_method_implemented\"",
+          "points": 20,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 2 - take damage method for monster implemented",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_2_take_damage_method_for_monster_implemented\"",
+          "points": 5,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 3 - fight method implemented",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_3_fight_method_implemented\"",
+          "points": 15,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 4 - main method simulates fight",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_4_main_method_simulates_fight\"",
+          "points": 5,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 5 - createMonster creates twenty monsters using",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_5_createMonster_creates_twenty_monsters_using_for_loop\"",
+          "points": 10,
+          "timeout": 60
+        },
+        {
+          "name": "DungeonsAndDragons - Task 2 - take damage method for player implemented",
+          "type": "run",
+          "run": "./gradlew test --tests \"de.phl.programmingproject.dnd.DungeonsAndDragonsTest.task_2_take_damage_method_for_player_implemented\"",
+          "points": 5,
+          "timeout": 60
+        }
+      ]
     }
   ]
 }
